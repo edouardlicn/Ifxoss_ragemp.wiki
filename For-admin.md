@@ -1,2 +1,2 @@
-[[Basic command]]
-[[Commercial]]
+* [[Basic command]]
+* [[Commercial]]
