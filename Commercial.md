@@ -28,4 +28,4 @@ Causion: The "id" of your clothingshop in "clothingshop" db table MUST BE THE SA
 1. /createbarbershop [price] on place you want to make barbershop management.
 2. get the latest id,and /setbusbuyermenu [id] to set buyer's menu place.
 3. Restart server
-4. 
+4. Find a place that can see your charactor standing there to set /setbscamdata [id]
