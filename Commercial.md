@@ -16,3 +16,10 @@ If you don't want to player to buy it,set a 99999999 price or hide the managemen
 5. Find a place that you can see your charactor when changing clothes and /setchcamdata id to set camera.
 
 Causion: The "id" of your clothingshop in "clothingshop" db table MUST BE THE SAME as in "business" one.
+
+## Cheapcar dealership
+
+1. /createcheapcardealership on place you want to make car shop management.
+2. get the latest id,and /setbusbuyermenu [id] to set buyer's menu place.
+3. Restart server
+4. /setccardealernewcarcoord [id] to set the buyer viewpoint(can see in 1st viewpoint).
