@@ -19,7 +19,13 @@ Causion: The "id" of your clothingshop in "clothingshop" db table MUST BE THE SA
 
 ## Cheapcar dealership
 
-1. /createcheapcardealership on place you want to make car shop management.
+1. /createcheapcardealership [price] on place you want to make car shop management.
 2. get the latest id,and /setbusbuyermenu [id] to set buyer's menu place.
 3. Restart server
 4. /setccardealernewcarcoord [id] to set the buyer viewpoint(can see in 1st viewpoint).
+
+## Barbershop
+1. /createbarbershop [price] on place you want to make barbershop management.
+2. get the latest id,and /setbusbuyermenu [id] to set buyer's menu place.
+3. Restart server
+4. 
